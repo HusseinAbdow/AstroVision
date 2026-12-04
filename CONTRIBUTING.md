@@ -27,7 +27,11 @@ git switch feature/wp1-input  # kendi dalınız
 - Giriş görüntüsünü yerinde değiştirmeyin; boyut ve veri tipini koruyun.
 - Ham FITS dosyalarını, ZIP arşivlerini, sanal ortamı ve kimlik bilgilerini
   commit etmeyin.
-- Gerçek olmayan deney sonucu veya işlenmiş astronomik görsel üretmeyin.
+- Gerçek deneylerden elde edilen işlenmiş astronomik görüntüleri raporlarda ve
+  deneylerde paylaşabilirsiniz.
+- Uydurulmuş deney sonucu üretmeyin.
+- Yapay görüntüleri gerçek gözlem olarak sunmayın.
+- Uygulanmamış algoritmaların sonuçlarını gerçekleştirilmiş gibi göstermeyin.
 
 ## Test
 
@@ -54,6 +58,11 @@ belirtin. En az bir ekip üyesi kodu inceler; depo sorumlusu merge eder.
 
 ## Deney Çıktıları
 
-Küçük ve rapora gerekli çıktılar `results/wpX/` altında PR ile paylaşılır.
-Büyük çıktılar, ham veri ve arşivler Git dışında onaylı ortak depolama
-üzerinden paylaşılır.
+Gerçek deneylerden elde edilen işlenmiş astronomik görüntüler rapor ve
+deneylerde kullanılabilir. Küçük ve rapora gerekli çıktılar `results/wpX/`
+altında PR ile paylaşılır. Büyük çıktılar, ham veri ve arşivler Git dışında
+onaylı ortak depolama üzerinden paylaşılır.
+
+Paylaşılan görüntülerin gerçek bir deneyde üretildiği, kullanılan yöntem ve
+parametrelerle birlikte belirtilir. Uydurulmuş sonuçlar, sahte gözlem verisi ve
+uygulanmamış yöntemlerin çıktıları paylaşılmaz.

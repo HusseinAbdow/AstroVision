@@ -5,6 +5,30 @@ gözlemi kullanır. Eagle Nebula (M16) üç ayrı dar bant gözlemiyle temsil ed
 diğer hedefler tek gözlem içerir. Dosyalar işlenmemiş kaynak veridir ve
 değiştirilmeden saklanır.
 
+## Veri Arşivinin Kurulumu
+
+Ham FITS dosyaları GitHub deposunda tutulmaz ve depo klonlandığında otomatik
+olarak indirilmez. Ekip içinde ayrıca paylaşılan FITS arşivini proje kök
+dizinine (`AstroVision/`) çıkarın. Arşiv, `data/raw/` altındaki mevcut klasör
+yapısını oluşturacak biçimde hazırlanmıştır:
+
+```bash
+cd AstroVision
+unzip /yol/astrovision_fits.zip -d .
+```
+
+Çıkarma sonrasında beklenen yapı:
+
+- `data/raw/nebulae/`: 5 bulutsu gözlemi.
+- `data/raw/galaxies/`: 3 galaksi gözlemi.
+- `data/raw/star_clusters/`: 2 yıldız kümesi gözlemi.
+- `data/raw/other/`: 2 diğer astronomik gözlem.
+
+Toplam 12 FITS dosyası ve 10 farklı astronomik hedef bulunmalıdır. Orijinal
+FITS dosyalarını değiştirmeyin; `data/metadata.csv` içindeki kaynak adresleri
+ve SHA-256 değerleri korunmalıdır. Çıkarma sonrasında bütünlüğü `data/metadata.csv`
+ile karşılaştırarak doğrulayın.
+
 ## Dosya Düzeni
 
 | Dosya | Hedef | Filtre / Bant | Kaynak |

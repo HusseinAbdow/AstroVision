@@ -22,8 +22,9 @@ değildir.
 - Yüzdelik tabanlı normalizasyon uygulamak (`lower`, `upper`).
 - PNG/JPEG dosyalarını gri tona dönüştürmek.
 - En-boy oranını koruyarak `max_side` sınırına göre yeniden boyutlandırmak.
-- Sabit görüntü, boş dosya, desteklenmeyen biçim ve geçersiz parametreler
-  için açık hata üretmek.
+- Sabit piksel yoğunluğuna sahip geçerli FITS görüntüleri için sıfır değerli
+  çıktı üretmek; boş dosya, geçersiz/desteklenmeyen dosya ve geçersiz
+  parametreler için açık hata üretmek.
 - Metadata sözlüğünü JSON uyumlu değerlerle döndürmek.
 - Kaynak FITS dosyasına hiçbir koşulda yazmamak.
 
@@ -86,7 +87,8 @@ PR üzerinden paylaşılır.
 
 - PNG/JPEG ve iki boyutlu FITS dosyaları okunur.
 - Çıktı `uint8`, iki boyutlu ve 0-255 aralığındadır.
-- NaN/Inf ve sabit görüntü güvenli ele alınır.
+- NaN/Inf güvenli ele alınır; sabit piksel yoğunluklu geçerli FITS görüntüsü
+  sıfır değerli `uint8` çıktı üretir.
 - Metadata anahtarları eksiksizdir.
 - Geçersiz yol ve parametreler açık hata verir.
 - `tests/test_wp1.py` geçer; rapor katkısı doldurulur.

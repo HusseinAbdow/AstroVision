@@ -27,6 +27,6 @@ def test_sho_rgb_contract():
     rgb = combine_sho(oiii, halpha, sii)
 
     assert rgb.shape == (4, 4, 3) and rgb.dtype == np.uint8
-    assert np.array_equal(rgb[..., 0], oiii)
+    assert np.array_equal(rgb[..., 0], sii)
     assert np.array_equal(rgb[..., 1], halpha)
-    assert np.array_equal(rgb[..., 2], sii)
+    assert np.array_equal(rgb[..., 2], oiii)
