@@ -1,0 +1,49 @@
+# Sanal ortamlar
+.venv/
+venv/
+env/
+
+# Python önbellekleri ve derlenmiş dosyalar
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Gizli ortam değişkenleri ve kimlik bilgileri
+.env
+.env.*
+*.key
+*.pem
+
+# İşletim sistemi ve editör dosyaları
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Astronomik veri seti ve arşivler (herkese açık depoya eklenmez)
+data/raw/*
+!data/raw/.gitkeep
+*.fits
+*.fit
+*.fts
+*.fits.gz
+*.zip
+
+# Deney çıktıları (seçili küçük çıktılar PR veya ortak klasör ile paylaşılır)
+results/*
+!results/.gitkeep
+!results/wp1/
+!results/wp2/
+!results/wp3/
+!results/wp4/
+!results/wp5/
+results/wp*/*
+!results/wp*/.gitkeep
+
+# Geçici geliştirme dosyaları
+tmp/
+scratch/
+*.log
