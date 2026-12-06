@@ -1,4 +1,4 @@
-# AstroVision
+# AstroVisionn
 
 AstroVision, astronomik gözlem görüntülerini geleneksel görüntü işleme
 yöntemleriyle iyileştiren bir Python projesidir. Proje; gürültü giderme,
